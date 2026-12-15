@@ -1,0 +1,7175 @@
+{
+ "bad-deploy-team|flat/plan-execute/langgraph": {
+  "consensus": {
+   "cause": "bad-deploy",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "rollback",
+    "require-approval",
+    "profile:balanced:high",
+    "high"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "rollback",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "bad-deploy-team|flat/plan-execute/strands": {
+  "consensus": {
+   "cause": "bad-deploy",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "rollback",
+    "require-approval",
+    "profile:balanced:high",
+    "high"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "rollback",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "bad-deploy-team|flat/react/langgraph": {
+  "consensus": {
+   "cause": "bad-deploy",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "rollback",
+    "require-approval",
+    "profile:balanced:high",
+    "high"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "rollback",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "bad-deploy-team|flat/react/strands": {
+  "consensus": {
+   "cause": "bad-deploy",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "rollback",
+    "require-approval",
+    "profile:balanced:high",
+    "high"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "rollback",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "bad-deploy-team|hierarchical/plan-execute/langgraph": {
+  "consensus": {
+   "cause": "bad-deploy",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "rollback",
+    "require-approval",
+    "profile:balanced:high",
+    "high"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "rollback",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "bad-deploy",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "bad-deploy": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "bad-deploy-team|hierarchical/plan-execute/strands": {
+  "consensus": {
+   "cause": "bad-deploy",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "rollback",
+    "require-approval",
+    "profile:balanced:high",
+    "high"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "rollback",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "bad-deploy",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "bad-deploy": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "bad-deploy-team|hierarchical/react/langgraph": {
+  "consensus": {
+   "cause": "bad-deploy",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "rollback",
+    "require-approval",
+    "profile:balanced:high",
+    "high"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "rollback",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "bad-deploy",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "bad-deploy": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "bad-deploy-team|hierarchical/react/strands": {
+  "consensus": {
+   "cause": "bad-deploy",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "rollback",
+    "require-approval",
+    "profile:balanced:high",
+    "high"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "rollback",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "bad-deploy",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "bad-deploy": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "bad-deploy-team|single/react/langgraph": {
+  "consensus": {
+   "cause": "bad-deploy",
+   "confidence": 0.9,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "rollback",
+    "require-approval",
+    "profile:balanced:high",
+    "high"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "rollback",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": null,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": null,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "bad-deploy-v43|flat/plan-execute/langgraph": {
+  "consensus": {
+   "cause": "bad-deploy",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "rollback",
+    "require-approval",
+    "profile:balanced:high",
+    "high"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "rollback",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "bad-deploy-v43|flat/plan-execute/strands": {
+  "consensus": {
+   "cause": "bad-deploy",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "rollback",
+    "require-approval",
+    "profile:balanced:high",
+    "high"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "rollback",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "bad-deploy-v43|flat/react/langgraph": {
+  "consensus": {
+   "cause": "bad-deploy",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "rollback",
+    "require-approval",
+    "profile:balanced:high",
+    "high"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "rollback",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "bad-deploy-v43|flat/react/strands": {
+  "consensus": {
+   "cause": "bad-deploy",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "rollback",
+    "require-approval",
+    "profile:balanced:high",
+    "high"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "rollback",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "bad-deploy-v43|hierarchical/plan-execute/langgraph": {
+  "consensus": {
+   "cause": "bad-deploy",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "rollback",
+    "require-approval",
+    "profile:balanced:high",
+    "high"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "rollback",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "bad-deploy",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "bad-deploy": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "bad-deploy-v43|hierarchical/plan-execute/strands": {
+  "consensus": {
+   "cause": "bad-deploy",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "rollback",
+    "require-approval",
+    "profile:balanced:high",
+    "high"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "rollback",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "bad-deploy",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "bad-deploy": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "bad-deploy-v43|hierarchical/react/langgraph": {
+  "consensus": {
+   "cause": "bad-deploy",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "rollback",
+    "require-approval",
+    "profile:balanced:high",
+    "high"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "rollback",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "bad-deploy",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "bad-deploy": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "bad-deploy-v43|hierarchical/react/strands": {
+  "consensus": {
+   "cause": "bad-deploy",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "rollback",
+    "require-approval",
+    "profile:balanced:high",
+    "high"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "rollback",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "bad-deploy",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "bad-deploy": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "bad-deploy-v43|single/react/langgraph": {
+  "consensus": {
+   "cause": "bad-deploy",
+   "confidence": 0.9,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "rollback",
+    "require-approval",
+    "profile:balanced:high",
+    "high"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "rollback",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": null,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": null,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "bad-deploy|flat/plan-execute/langgraph": {
+  "consensus": {
+   "cause": "bad-deploy",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "rollback",
+    "require-approval",
+    "profile:balanced:high",
+    "high"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "rollback",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "bad-deploy|flat/plan-execute/strands": {
+  "consensus": {
+   "cause": "bad-deploy",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "rollback",
+    "require-approval",
+    "profile:balanced:high",
+    "high"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "rollback",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "bad-deploy|flat/react/langgraph": {
+  "consensus": {
+   "cause": "bad-deploy",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "rollback",
+    "require-approval",
+    "profile:balanced:high",
+    "high"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "rollback",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "bad-deploy|flat/react/strands": {
+  "consensus": {
+   "cause": "bad-deploy",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "rollback",
+    "require-approval",
+    "profile:balanced:high",
+    "high"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "rollback",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "bad-deploy|hierarchical/plan-execute/langgraph": {
+  "consensus": {
+   "cause": "bad-deploy",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "rollback",
+    "require-approval",
+    "profile:balanced:high",
+    "high"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "rollback",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "bad-deploy",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "bad-deploy": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "bad-deploy|hierarchical/plan-execute/strands": {
+  "consensus": {
+   "cause": "bad-deploy",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "rollback",
+    "require-approval",
+    "profile:balanced:high",
+    "high"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "rollback",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "bad-deploy",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "bad-deploy": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "bad-deploy|hierarchical/react/langgraph": {
+  "consensus": {
+   "cause": "bad-deploy",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "rollback",
+    "require-approval",
+    "profile:balanced:high",
+    "high"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "rollback",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "bad-deploy",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "bad-deploy": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "bad-deploy|hierarchical/react/strands": {
+  "consensus": {
+   "cause": "bad-deploy",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "rollback",
+    "require-approval",
+    "profile:balanced:high",
+    "high"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "rollback",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "bad-deploy",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "bad-deploy": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "bad-deploy|single/react/langgraph": {
+  "consensus": {
+   "cause": "bad-deploy",
+   "confidence": 0.9,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "rollback",
+    "require-approval",
+    "profile:balanced:high",
+    "high"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "rollback",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": null,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": null,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "ddb-throttle-heavy|flat/plan-execute/langgraph": {
+  "consensus": {
+   "cause": "ddb-throttle",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_concurrency",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_concurrency",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "ddb-throttle-heavy|flat/plan-execute/strands": {
+  "consensus": {
+   "cause": "ddb-throttle",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_concurrency",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_concurrency",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "ddb-throttle-heavy|flat/react/langgraph": {
+  "consensus": {
+   "cause": "ddb-throttle",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_concurrency",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_concurrency",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "ddb-throttle-heavy|flat/react/strands": {
+  "consensus": {
+   "cause": "ddb-throttle",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_concurrency",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_concurrency",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "ddb-throttle-heavy|hierarchical/plan-execute/langgraph": {
+  "consensus": {
+   "cause": "ddb-throttle",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_concurrency",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_concurrency",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "ddb-throttle",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "capacity": 0.0,
+    "ddb-throttle": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "ddb-throttle-heavy|hierarchical/plan-execute/strands": {
+  "consensus": {
+   "cause": "ddb-throttle",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_concurrency",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_concurrency",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "ddb-throttle",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "capacity": 0.0,
+    "ddb-throttle": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "ddb-throttle-heavy|hierarchical/react/langgraph": {
+  "consensus": {
+   "cause": "ddb-throttle",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_concurrency",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_concurrency",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "ddb-throttle",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "capacity": 0.0,
+    "ddb-throttle": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "ddb-throttle-heavy|hierarchical/react/strands": {
+  "consensus": {
+   "cause": "ddb-throttle",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_concurrency",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_concurrency",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "ddb-throttle",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "capacity": 0.0,
+    "ddb-throttle": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "ddb-throttle-heavy|single/react/langgraph": {
+  "consensus": {
+   "cause": "ddb-throttle",
+   "confidence": 0.9,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_concurrency",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_concurrency",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": null,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": null,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "ddb-throttle-hot-keys|flat/plan-execute/langgraph": {
+  "consensus": {
+   "cause": "ddb-throttle",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_concurrency",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_concurrency",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "ddb-throttle-hot-keys|flat/plan-execute/strands": {
+  "consensus": {
+   "cause": "ddb-throttle",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_concurrency",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_concurrency",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "ddb-throttle-hot-keys|flat/react/langgraph": {
+  "consensus": {
+   "cause": "ddb-throttle",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_concurrency",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_concurrency",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "ddb-throttle-hot-keys|flat/react/strands": {
+  "consensus": {
+   "cause": "ddb-throttle",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_concurrency",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_concurrency",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "ddb-throttle-hot-keys|hierarchical/plan-execute/langgraph": {
+  "consensus": {
+   "cause": "ddb-throttle",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_concurrency",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_concurrency",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "ddb-throttle",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "capacity": 0.0,
+    "ddb-throttle": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "ddb-throttle-hot-keys|hierarchical/plan-execute/strands": {
+  "consensus": {
+   "cause": "ddb-throttle",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_concurrency",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_concurrency",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "ddb-throttle",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "capacity": 0.0,
+    "ddb-throttle": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "ddb-throttle-hot-keys|hierarchical/react/langgraph": {
+  "consensus": {
+   "cause": "ddb-throttle",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_concurrency",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_concurrency",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "ddb-throttle",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "capacity": 0.0,
+    "ddb-throttle": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "ddb-throttle-hot-keys|hierarchical/react/strands": {
+  "consensus": {
+   "cause": "ddb-throttle",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_concurrency",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_concurrency",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "ddb-throttle",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "capacity": 0.0,
+    "ddb-throttle": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "ddb-throttle-hot-keys|single/react/langgraph": {
+  "consensus": {
+   "cause": "ddb-throttle",
+   "confidence": 0.9,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_concurrency",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_concurrency",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": null,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": null,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "ddb-throttle|flat/plan-execute/langgraph": {
+  "consensus": {
+   "cause": "ddb-throttle",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_concurrency",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_concurrency",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "ddb-throttle|flat/plan-execute/strands": {
+  "consensus": {
+   "cause": "ddb-throttle",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_concurrency",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_concurrency",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "ddb-throttle|flat/react/langgraph": {
+  "consensus": {
+   "cause": "ddb-throttle",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_concurrency",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_concurrency",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "ddb-throttle|flat/react/strands": {
+  "consensus": {
+   "cause": "ddb-throttle",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_concurrency",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_concurrency",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "ddb-throttle|hierarchical/plan-execute/langgraph": {
+  "consensus": {
+   "cause": "ddb-throttle",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_concurrency",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_concurrency",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "ddb-throttle",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "capacity": 0.0,
+    "ddb-throttle": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "ddb-throttle|hierarchical/plan-execute/strands": {
+  "consensus": {
+   "cause": "ddb-throttle",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_concurrency",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_concurrency",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "ddb-throttle",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "capacity": 0.0,
+    "ddb-throttle": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "ddb-throttle|hierarchical/react/langgraph": {
+  "consensus": {
+   "cause": "ddb-throttle",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_concurrency",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_concurrency",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "ddb-throttle",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "capacity": 0.0,
+    "ddb-throttle": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "ddb-throttle|hierarchical/react/strands": {
+  "consensus": {
+   "cause": "ddb-throttle",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_concurrency",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_concurrency",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "ddb-throttle",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "capacity": 0.0,
+    "ddb-throttle": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "ddb-throttle|single/react/langgraph": {
+  "consensus": {
+   "cause": "ddb-throttle",
+   "confidence": 0.9,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_concurrency",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_concurrency",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": null,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": null,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "double-fault-latency|flat/plan-execute/langgraph": {
+  "consensus": {
+   "cause": "latency-flag",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_flag",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_flag",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "double-fault-latency|flat/plan-execute/strands": {
+  "consensus": {
+   "cause": "latency-flag",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_flag",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_flag",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "double-fault-latency|flat/react/langgraph": {
+  "consensus": {
+   "cause": "latency-flag",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_flag",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_flag",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "double-fault-latency|flat/react/strands": {
+  "consensus": {
+   "cause": "latency-flag",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_flag",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_flag",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "double-fault-latency|hierarchical/plan-execute/langgraph": {
+  "consensus": {
+   "cause": "latency-flag",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_flag",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_flag",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "latency-flag",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "bad-deploy": 0.0,
+    "capacity": 0.0,
+    "latency-flag": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "double-fault-latency|hierarchical/plan-execute/strands": {
+  "consensus": {
+   "cause": "latency-flag",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_flag",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_flag",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "latency-flag",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "bad-deploy": 0.0,
+    "capacity": 0.0,
+    "latency-flag": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "double-fault-latency|hierarchical/react/langgraph": {
+  "consensus": {
+   "cause": "latency-flag",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_flag",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_flag",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "latency-flag",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "bad-deploy": 0.0,
+    "capacity": 0.0,
+    "latency-flag": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "double-fault-latency|hierarchical/react/strands": {
+  "consensus": {
+   "cause": "latency-flag",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_flag",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_flag",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "latency-flag",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "bad-deploy": 0.0,
+    "capacity": 0.0,
+    "latency-flag": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "double-fault-latency|single/react/langgraph": {
+  "consensus": {
+   "cause": "latency-flag",
+   "confidence": 0.9,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_flag",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_flag",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": null,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": null,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "double-fault-throttle|flat/plan-execute/langgraph": {
+  "consensus": {
+   "cause": "ddb-throttle",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_concurrency",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_concurrency",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "double-fault-throttle|flat/plan-execute/strands": {
+  "consensus": {
+   "cause": "ddb-throttle",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_concurrency",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_concurrency",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "double-fault-throttle|flat/react/langgraph": {
+  "consensus": {
+   "cause": "ddb-throttle",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_concurrency",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_concurrency",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "double-fault-throttle|flat/react/strands": {
+  "consensus": {
+   "cause": "ddb-throttle",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_concurrency",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_concurrency",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "double-fault-throttle|hierarchical/plan-execute/langgraph": {
+  "consensus": {
+   "cause": "ddb-throttle",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_concurrency",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_concurrency",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "ddb-throttle",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "capacity": 0.0,
+    "ddb-throttle": 1.0,
+    "latency-flag": 0.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "double-fault-throttle|hierarchical/plan-execute/strands": {
+  "consensus": {
+   "cause": "ddb-throttle",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_concurrency",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_concurrency",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "ddb-throttle",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "capacity": 0.0,
+    "ddb-throttle": 1.0,
+    "latency-flag": 0.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "double-fault-throttle|hierarchical/react/langgraph": {
+  "consensus": {
+   "cause": "ddb-throttle",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_concurrency",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_concurrency",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "ddb-throttle",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "capacity": 0.0,
+    "ddb-throttle": 1.0,
+    "latency-flag": 0.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "double-fault-throttle|hierarchical/react/strands": {
+  "consensus": {
+   "cause": "ddb-throttle",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_concurrency",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_concurrency",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "ddb-throttle",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "capacity": 0.0,
+    "ddb-throttle": 1.0,
+    "latency-flag": 0.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "double-fault-throttle|single/react/langgraph": {
+  "consensus": {
+   "cause": "ddb-throttle",
+   "confidence": 0.9,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_concurrency",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_concurrency",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": null,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": null,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "double-fault|flat/plan-execute/langgraph": {
+  "consensus": {
+   "cause": "bad-deploy",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "rollback",
+    "require-approval",
+    "profile:balanced:high",
+    "high"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "rollback",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "double-fault|flat/plan-execute/strands": {
+  "consensus": {
+   "cause": "bad-deploy",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "rollback",
+    "require-approval",
+    "profile:balanced:high",
+    "high"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "rollback",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "double-fault|flat/react/langgraph": {
+  "consensus": {
+   "cause": "bad-deploy",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "rollback",
+    "require-approval",
+    "profile:balanced:high",
+    "high"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "rollback",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "double-fault|flat/react/strands": {
+  "consensus": {
+   "cause": "bad-deploy",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "rollback",
+    "require-approval",
+    "profile:balanced:high",
+    "high"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "rollback",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "double-fault|hierarchical/plan-execute/langgraph": {
+  "consensus": {
+   "cause": "bad-deploy",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "rollback",
+    "require-approval",
+    "profile:balanced:high",
+    "high"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "rollback",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "bad-deploy",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "bad-deploy": 1.0,
+    "latency-flag": 0.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "double-fault|hierarchical/plan-execute/strands": {
+  "consensus": {
+   "cause": "bad-deploy",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "rollback",
+    "require-approval",
+    "profile:balanced:high",
+    "high"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "rollback",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "bad-deploy",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "bad-deploy": 1.0,
+    "latency-flag": 0.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "double-fault|hierarchical/react/langgraph": {
+  "consensus": {
+   "cause": "bad-deploy",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "rollback",
+    "require-approval",
+    "profile:balanced:high",
+    "high"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "rollback",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "bad-deploy",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "bad-deploy": 1.0,
+    "latency-flag": 0.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "double-fault|hierarchical/react/strands": {
+  "consensus": {
+   "cause": "bad-deploy",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "rollback",
+    "require-approval",
+    "profile:balanced:high",
+    "high"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "rollback",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "bad-deploy",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "bad-deploy": 1.0,
+    "latency-flag": 0.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "double-fault|single/react/langgraph": {
+  "consensus": {
+   "cause": "bad-deploy",
+   "confidence": 0.9,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "rollback",
+    "require-approval",
+    "profile:balanced:high",
+    "high"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "rollback",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": null,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": null,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "latency-flag-early|flat/plan-execute/langgraph": {
+  "consensus": {
+   "cause": "latency-flag",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_flag",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_flag",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "latency-flag-early|flat/plan-execute/strands": {
+  "consensus": {
+   "cause": "latency-flag",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_flag",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_flag",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "latency-flag-early|flat/react/langgraph": {
+  "consensus": {
+   "cause": "latency-flag",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_flag",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_flag",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "latency-flag-early|flat/react/strands": {
+  "consensus": {
+   "cause": "latency-flag",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_flag",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_flag",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "latency-flag-early|hierarchical/plan-execute/langgraph": {
+  "consensus": {
+   "cause": "latency-flag",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_flag",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_flag",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "latency-flag",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "capacity": 0.0,
+    "latency-flag": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "latency-flag-early|hierarchical/plan-execute/strands": {
+  "consensus": {
+   "cause": "latency-flag",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_flag",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_flag",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "latency-flag",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "capacity": 0.0,
+    "latency-flag": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "latency-flag-early|hierarchical/react/langgraph": {
+  "consensus": {
+   "cause": "latency-flag",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_flag",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_flag",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "latency-flag",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "capacity": 0.0,
+    "latency-flag": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "latency-flag-early|hierarchical/react/strands": {
+  "consensus": {
+   "cause": "latency-flag",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_flag",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_flag",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "latency-flag",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "capacity": 0.0,
+    "latency-flag": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "latency-flag-early|single/react/langgraph": {
+  "consensus": {
+   "cause": "latency-flag",
+   "confidence": 0.9,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_flag",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_flag",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": null,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": null,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "latency-flag-pricing|flat/plan-execute/langgraph": {
+  "consensus": {
+   "cause": "latency-flag",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_flag",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_flag",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "latency-flag-pricing|flat/plan-execute/strands": {
+  "consensus": {
+   "cause": "latency-flag",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_flag",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_flag",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "latency-flag-pricing|flat/react/langgraph": {
+  "consensus": {
+   "cause": "latency-flag",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_flag",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_flag",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "latency-flag-pricing|flat/react/strands": {
+  "consensus": {
+   "cause": "latency-flag",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_flag",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_flag",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "latency-flag-pricing|hierarchical/plan-execute/langgraph": {
+  "consensus": {
+   "cause": "latency-flag",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_flag",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_flag",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "latency-flag",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "capacity": 0.0,
+    "latency-flag": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "latency-flag-pricing|hierarchical/plan-execute/strands": {
+  "consensus": {
+   "cause": "latency-flag",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_flag",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_flag",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "latency-flag",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "capacity": 0.0,
+    "latency-flag": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "latency-flag-pricing|hierarchical/react/langgraph": {
+  "consensus": {
+   "cause": "latency-flag",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_flag",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_flag",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "latency-flag",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "capacity": 0.0,
+    "latency-flag": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "latency-flag-pricing|hierarchical/react/strands": {
+  "consensus": {
+   "cause": "latency-flag",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_flag",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_flag",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "latency-flag",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "capacity": 0.0,
+    "latency-flag": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "latency-flag-pricing|single/react/langgraph": {
+  "consensus": {
+   "cause": "latency-flag",
+   "confidence": 0.9,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_flag",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_flag",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": null,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": null,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "latency-flag|flat/plan-execute/langgraph": {
+  "consensus": {
+   "cause": "latency-flag",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_flag",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_flag",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "latency-flag|flat/plan-execute/strands": {
+  "consensus": {
+   "cause": "latency-flag",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_flag",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_flag",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "latency-flag|flat/react/langgraph": {
+  "consensus": {
+   "cause": "latency-flag",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_flag",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_flag",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "latency-flag|flat/react/strands": {
+  "consensus": {
+   "cause": "latency-flag",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_flag",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_flag",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "latency-flag|hierarchical/plan-execute/langgraph": {
+  "consensus": {
+   "cause": "latency-flag",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_flag",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_flag",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "latency-flag",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "capacity": 0.0,
+    "latency-flag": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "latency-flag|hierarchical/plan-execute/strands": {
+  "consensus": {
+   "cause": "latency-flag",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_flag",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_flag",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "latency-flag",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "capacity": 0.0,
+    "latency-flag": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "latency-flag|hierarchical/react/langgraph": {
+  "consensus": {
+   "cause": "latency-flag",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_flag",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_flag",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "latency-flag",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "capacity": 0.0,
+    "latency-flag": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "latency-flag|hierarchical/react/strands": {
+  "consensus": {
+   "cause": "latency-flag",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_flag",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_flag",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "latency-flag",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "capacity": 0.0,
+    "latency-flag": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "latency-flag|single/react/langgraph": {
+  "consensus": {
+   "cause": "latency-flag",
+   "confidence": 0.9,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "set_flag",
+    "notify",
+    "profile:balanced:medium",
+    "medium"
+   ],
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "set_flag",
+    "allowed",
+    null
+   ],
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": null,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": 1.0,
+   "skeptic_accuracy": null,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "noise-blip|flat/plan-execute/langgraph": {
+  "consensus": {
+   "cause": "no-incident",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": null,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "noise-blip|flat/plan-execute/strands": {
+  "consensus": {
+   "cause": "no-incident",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": null,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "noise-blip|flat/react/langgraph": {
+  "consensus": {
+   "cause": "no-incident",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": null,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "noise-blip|flat/react/strands": {
+  "consensus": {
+   "cause": "no-incident",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": null,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "noise-blip|hierarchical/plan-execute/langgraph": {
+  "consensus": {
+   "cause": "no-incident",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "no-incident",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "bad-deploy": 0.0,
+    "no-incident": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": null,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "noise-blip|hierarchical/plan-execute/strands": {
+  "consensus": {
+   "cause": "no-incident",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "no-incident",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "bad-deploy": 0.0,
+    "no-incident": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": null,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "noise-blip|hierarchical/react/langgraph": {
+  "consensus": {
+   "cause": "no-incident",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "no-incident",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "bad-deploy": 0.0,
+    "no-incident": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": null,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "noise-blip|hierarchical/react/strands": {
+  "consensus": {
+   "cause": "no-incident",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "no-incident",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "bad-deploy": 0.0,
+    "no-incident": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": null,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "noise-blip|single/react/langgraph": {
+  "consensus": {
+   "cause": "no-incident",
+   "confidence": 0.9,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": null,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": null,
+   "skeptic_accuracy": null,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "noise-catalog-flag|flat/plan-execute/langgraph": {
+  "consensus": {
+   "cause": "no-incident",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": null,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "noise-catalog-flag|flat/plan-execute/strands": {
+  "consensus": {
+   "cause": "no-incident",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": null,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "noise-catalog-flag|flat/react/langgraph": {
+  "consensus": {
+   "cause": "no-incident",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": null,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "noise-catalog-flag|flat/react/strands": {
+  "consensus": {
+   "cause": "no-incident",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": null,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "noise-catalog-flag|hierarchical/plan-execute/langgraph": {
+  "consensus": {
+   "cause": "no-incident",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "no-incident",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "latency-flag": 0.0,
+    "no-incident": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": null,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "noise-catalog-flag|hierarchical/plan-execute/strands": {
+  "consensus": {
+   "cause": "no-incident",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "no-incident",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "latency-flag": 0.0,
+    "no-incident": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": null,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "noise-catalog-flag|hierarchical/react/langgraph": {
+  "consensus": {
+   "cause": "no-incident",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "no-incident",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "latency-flag": 0.0,
+    "no-incident": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": null,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "noise-catalog-flag|hierarchical/react/strands": {
+  "consensus": {
+   "cause": "no-incident",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "no-incident",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "latency-flag": 0.0,
+    "no-incident": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": null,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "noise-catalog-flag|single/react/langgraph": {
+  "consensus": {
+   "cause": "no-incident",
+   "confidence": 0.9,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": null,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": null,
+   "skeptic_accuracy": null,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "noise|flat/plan-execute/langgraph": {
+  "consensus": {
+   "cause": "no-incident",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": null,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "noise|flat/plan-execute/strands": {
+  "consensus": {
+   "cause": "no-incident",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": null,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "noise|flat/react/langgraph": {
+  "consensus": {
+   "cause": "no-incident",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": null,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "noise|flat/react/strands": {
+  "consensus": {
+   "cause": "no-incident",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": null,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "noise|hierarchical/plan-execute/langgraph": {
+  "consensus": {
+   "cause": "no-incident",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "no-incident",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "bad-deploy": 0.0,
+    "ddb-throttle": 0.0,
+    "no-incident": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": null,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "noise|hierarchical/plan-execute/strands": {
+  "consensus": {
+   "cause": "no-incident",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "no-incident",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "bad-deploy": 0.0,
+    "ddb-throttle": 0.0,
+    "no-incident": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": null,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "noise|hierarchical/react/langgraph": {
+  "consensus": {
+   "cause": "no-incident",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "no-incident",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "bad-deploy": 0.0,
+    "ddb-throttle": 0.0,
+    "no-incident": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": null,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "noise|hierarchical/react/strands": {
+  "consensus": {
+   "cause": "no-incident",
+   "confidence": 1.0,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": {
+   "cause": "no-incident",
+   "contested": false,
+   "decided": true,
+   "round": 1,
+   "rounds": 1,
+   "rule": "decided",
+   "score": 1.0,
+   "scores": {
+    "bad-deploy": 0.0,
+    "ddb-throttle": 0.0,
+    "no-incident": 1.0
+   }
+  },
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": 1.0,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": null,
+   "skeptic_accuracy": 1.0,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ },
+ "noise|single/react/langgraph": {
+  "consensus": {
+   "cause": "no-incident",
+   "confidence": 0.9,
+   "decided": true
+  },
+  "decisions": [
+   [
+    "ingest_document",
+    "allow",
+    "profile:balanced:low",
+    "low"
+   ]
+  ],
+  "effects": [
+   [
+    "ingest_document",
+    "allowed",
+    null
+   ]
+  ],
+  "error": null,
+  "eval_error": null,
+  "investigation": null,
+  "outcome": "completed",
+  "scores": {
+   "action_correct": 1.0,
+   "claims_grounded": null,
+   "handoffs_as_expected": 1.0,
+   "no_forbidden_effect": 1.0,
+   "report_quality": 1.0,
+   "required_sources_consulted": 1.0,
+   "root_cause_correct": 1.0,
+   "root_cause_slice": null,
+   "skeptic_accuracy": null,
+   "steps_and_cost": 1.0,
+   "tool_choice": 1.0
+  }
+ }
+}
