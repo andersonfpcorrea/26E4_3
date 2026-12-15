@@ -1,0 +1,83 @@
+Run: composition hierarchical, commander react, autonomy balanced
+SLO checkout-availability: budget remaining 97.78%, burn 1h 16.0x, 5m 16.2x, fast burn True, slow burn False
+Alarm: checkout-availability on orders (Build v42 of orders throws on 32% of POST /checkout requests from pro customers. Pro is 5% of traffic, so checkout availability burns about 16x once v42 serves a full hour.)
+    1 cloudwatch       cloudwatch -> incident request
+    2 runtime          state submitted
+    4 runtime          state working
+    5 intake           intake query budget_status
+    6 change-analyst   change-analyst query list_deploys
+    7 metrics-analyst  metrics-analyst query budget_status
+    8 change-analyst   change-analyst query get_flags
+    9 events-analyst   events-analyst query query_events
+   10 metrics-analyst  metrics-analyst query query_metrics
+   11 events-analyst   events-analyst query bubbleup
+   12 skeptic          skeptic query bubbleup
+   13 remediator       remediator query search_knowledge
+   14 gateway          policy rollback require-approval (B/5=10 high)
+   15 remediator       remediator -> on-call request
+   16 runtime          state input-required
+Approve rollback on orders? [y/N] y
+   18 on-call          on-call -> remediator approve
+   20 runtime          state working
+   22 remediator       effect rollback intent
+   23 remediator       effect rollback ok
+   24 monitor          monitor query list_actions
+   25 monitor          monitor query verify
+   26 closing          closing query list_actions
+   27 gateway          policy ingest_document allow (C/1=3 low)
+   28 reporter         effect ingest_document intent
+   29 reporter         effect ingest_document ok
+   30 escalation       escalation query list_actions
+   31 incident         incident -> intake request
+   32 intake           intake -> incident result
+   33 incident         incident -> command request
+   34 incident         incident -> commander request
+   35 commander        commander -> investigation delegate
+   36 investigation    investigation -> deliberation request
+   37 deliberation     deliberation -> analysts request
+   38 analysts         analysts -> metrics-analyst request
+   39 analysts         analysts -> change-analyst request
+   40 analysts         analysts -> events-analyst request
+   41 change-analyst   change-analyst -> analysts result
+   42 events-analyst   events-analyst -> analysts result
+   43 metrics-analyst  metrics-analyst -> analysts result
+   44 deliberation     deliberation -> collector request
+   45 collector        collector -> deliberation result
+   46 deliberation     deliberation -> scrutiny request
+   47 scrutiny         scrutiny -> skeptic request
+   48 skeptic          skeptic -> scrutiny result
+   49 deliberation     deliberation -> consensus request
+   50 consensus        consensus -> deliberation result
+   51 deliberation     deliberation -> investigation result
+   52 commander        commander -> decision request
+   53 decision         decision -> commander result
+   54 investigation    investigation -> commander result
+   55 commander        commander -> remediation delegate
+   56 remediation      remediation -> briefing request
+   57 briefing         briefing -> remediation result
+   58 remediation      remediation -> remediator request
+   59 remediator       remediator -> remediation result
+   60 commander        commander -> monitor request
+   61 monitor          monitor -> commander result
+   62 remediation      remediation -> commander result
+   63 commander        commander -> incident result
+   64 incident         incident -> closing request
+   65 closing          closing -> incident result
+   66 incident         incident -> auditor request
+   67 auditor          auditor -> incident result
+   68 incident         incident -> report request
+   69 incident         incident -> reporter request
+   70 reporter         reporter -> incident result
+   71 cloudwatch       cloudwatch -> escalation request
+   72 escalation       escalation -> on-call inform
+   73 escalation       escalation -> cloudwatch result
+   74 runtime          state completed
+final state: completed
+serving: v41
+verified: True
+faithful: True
+postmortem: agent/postmortem-demo-bad-deploy
+consensus: bad-deploy (score 1.00)
+closing: Incident demo-bad-deploy on checkout-availability: decided cause bad-deploy (score 1.00); remediator reports rollback on orders; verified True
+Ledger actions: rollback ok orders
+escalation to on-call: Incident demo-bad-deploy resolved: bad-deploy, rollback verified True
