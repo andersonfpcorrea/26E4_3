@@ -1,0 +1,10 @@
+autonomy: balanced
+composition: hierarchical
+commander: react
+approver: on-call
+consensus_weights: {}
+watchdog_timeout: 120
+watchdog_attempts: 3
+max_turns: 10
+investigation_rounds: 2
+cooldown_seconds: 300
