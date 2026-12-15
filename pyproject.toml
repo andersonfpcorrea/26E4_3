@@ -1,0 +1,52 @@
+[project]
+name = "workspace"
+version = "0.0.0"
+requires-python = ">=3.13"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3",
+    "ruff>=0.8",
+    "moto[dynamodb,logs,lambda,ssm,cloudwatch,sqs,s3]>=5",
+    "primitives",
+    "primitives-aws",
+    "incident-responder[analyst]",
+    "orders",
+    "infra",
+    "visualizer",
+]
+docs = [
+    "markdown-pdf==1.13.3",
+    "pymupdf>=1.26,<2",
+]
+
+[tool.uv]
+default-groups = ["dev", "docs"]
+
+[tool.uv.workspace]
+members = ["packages/*", "apps/*", "services/*", "infra"]
+
+[tool.uv.sources]
+primitives = { workspace = true }
+primitives-aws = { workspace = true }
+incident-responder = { workspace = true }
+orders = { workspace = true }
+infra = { workspace = true }
+visualizer = { workspace = true }
+
+[tool.pytest.ini_options]
+testpaths = ["packages", "apps", "services", "infra"]
+norecursedirs = ["cdk.out", ".venv", "node_modules"]
+addopts = ["-m", "not parity"]
+markers = [
+    "parity: the full 15 scenario x 9 variant offline parity golden (make test-parity)",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+extend-exclude = ["docs"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

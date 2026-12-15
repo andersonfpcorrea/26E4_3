@@ -1,0 +1,16 @@
+profile: production
+windows:
+  production: 720
+  demo: 24
+slos:
+  - name: checkout-availability
+    service: orders
+    endpoint: POST /checkout
+    kind: availability
+    target: 0.999
+  - name: checkout-latency
+    service: orders
+    endpoint: POST /checkout
+    kind: latency
+    target: 0.99
+    threshold_ms: 300

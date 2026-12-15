@@ -1,0 +1,19 @@
+[project]
+name = "visualizer"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "incident-responder",
+    "streamlit>=1.67,<1.68",
+    "boto3>=1.35",
+]
+
+[tool.uv.sources]
+incident-responder = { workspace = true }
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/visualizer"]
