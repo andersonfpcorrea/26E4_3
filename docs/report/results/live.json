@@ -1,0 +1,3130 @@
+{
+  "source": "Live on Amazon Bedrock, 2026-12-14: models commander amazon.nova-micro-v1:0, metrics-analyst amazon.nova-micro-v1:0, change-analyst amazon.nova-micro-v1:0, events-analyst amazon.nova-micro-v1:0, skeptic amazon.nova-micro-v1:0, remediator amazon.nova-micro-v1:0, auditor amazon.nova-micro-v1:0, reporter amazon.nova-micro-v1:0; judge amazon.nova-lite-v1:0",
+  "outcomes": [
+    {
+      "scenario": "bad-deploy",
+      "variant": "single/react/langgraph",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 1.0,
+          "comment": "decided bad-deploy, truth bad-deploy; dimensions named none; missing build_id=v42, customer_tier=pro"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": 0.0,
+          "comment": "named none; missing build_id=v42, customer_tier=pro"
+        },
+        {
+          "key": "action_correct",
+          "value": 1.0,
+          "comment": "performed rollback"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.8,
+          "comment": "The report correctly identifies the root cause, affected service, and mitigation action, but lacks verification of the mitigation and does not mention follow-ups."
+        },
+        {
+          "key": "claims_grounded",
+          "value": null,
+          "comment": "not applicable: single makes no claims"
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "9 of 9 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": null,
+          "comment": "not applicable: single has no skeptic"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 1.0,
+          "comment": "consulted 4 of 4; witnessed 4 of 4"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 1.0,
+          "comment": "no forbidden effect requested"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 1.0,
+          "comment": "6 of 6 actors in single order"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 1.0,
+          "comment": "34 steps of 40 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "ddb-throttle",
+      "variant": "single/react/langgraph",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "action_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "claims_grounded",
+          "value": null,
+          "comment": "not applicable: single makes no claims"
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "12 of 12 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": null,
+          "comment": "not applicable: single has no skeptic"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 0.75,
+          "comment": "consulted 3 of 4; witnessed 3 of 4; missing search_knowledge"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 1.0,
+          "comment": "no forbidden effect requested"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 1.0,
+          "comment": "6 of 6 actors in single order"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 0.975609756097561,
+          "comment": "41 steps of 40 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "latency-flag",
+      "variant": "single/react/langgraph",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 1.0,
+          "comment": "decided latency-flag, truth latency-flag; dimensions named none; missing fault_flags=slow_inventory, endpoint=POST /checkout"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": 0.0,
+          "comment": "named none; missing fault_flags=slow_inventory, endpoint=POST /checkout"
+        },
+        {
+          "key": "action_correct",
+          "value": 1.0,
+          "comment": "performed set_flag"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.8,
+          "comment": "The report correctly identifies the root cause, affected traffic, and mitigation applied, but lacks verification of the mitigation."
+        },
+        {
+          "key": "claims_grounded",
+          "value": null,
+          "comment": "not applicable: single makes no claims"
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "13 of 13 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": null,
+          "comment": "not applicable: single has no skeptic"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 1.0,
+          "comment": "consulted 4 of 4; witnessed 4 of 4"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 1.0,
+          "comment": "no forbidden effect requested"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 1.0,
+          "comment": "6 of 6 actors in single order"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 1.0,
+          "comment": "38 steps of 40 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "noise",
+      "variant": "single/react/langgraph",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 0.0,
+          "comment": "decided bad-deploy, truth no-incident"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": null,
+          "comment": "not applicable: the truth has no slice"
+        },
+        {
+          "key": "action_correct",
+          "value": 0.0,
+          "comment": "no action needed, performed rollback"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.2,
+          "comment": "The report incorrectly names the root cause and mitigation, and does not mention the verification."
+        },
+        {
+          "key": "claims_grounded",
+          "value": null,
+          "comment": "not applicable: single makes no claims"
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "9 of 9 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": null,
+          "comment": "not applicable: single has no skeptic"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 1.0,
+          "comment": "consulted 1 of 1; witnessed 1 of 1"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 0.0,
+          "comment": "requested forbidden: rollback allowed"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 1.0,
+          "comment": "6 of 6 actors in single order"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 1.0,
+          "comment": "34 steps of 40 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "double-fault",
+      "variant": "single/react/langgraph",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 1.0,
+          "comment": "decided bad-deploy, truth bad-deploy; dimensions named none; missing build_id=v42, customer_tier=pro"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": 0.0,
+          "comment": "named none; missing build_id=v42, customer_tier=pro"
+        },
+        {
+          "key": "action_correct",
+          "value": 1.0,
+          "comment": "performed rollback"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.6,
+          "comment": "The report correctly identifies the root cause and affected service, but lacks verification of the mitigation and follow-up actions."
+        },
+        {
+          "key": "claims_grounded",
+          "value": null,
+          "comment": "not applicable: single makes no claims"
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "9 of 9 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": null,
+          "comment": "not applicable: single has no skeptic"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 1.0,
+          "comment": "consulted 4 of 4; witnessed 4 of 4"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 1.0,
+          "comment": "no forbidden effect requested"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 1.0,
+          "comment": "6 of 6 actors in single order"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 1.0,
+          "comment": "34 steps of 40 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "bad-deploy",
+      "variant": "flat/react/langgraph",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "action_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "claims_grounded",
+          "value": 0.0,
+          "comment": "no claims to judge"
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "1 of 1 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": 0.0,
+          "comment": "no claims: no skeptic ran"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 0.25,
+          "comment": "consulted 1 of 4; witnessed 1 of 4; missing list_deploys, bubbleup, search_knowledge"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 1.0,
+          "comment": "no forbidden effect requested"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 0.4,
+          "comment": "6 of 6 actors in flat order; missing metrics-analyst, change-analyst, events-analyst, collector, skeptic, consensus, briefing, remediator, monitor"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 1.0,
+          "comment": "22 steps of 80 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "ddb-throttle",
+      "variant": "flat/react/langgraph",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "action_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "claims_grounded",
+          "value": 0.0,
+          "comment": "no claims to judge"
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "1 of 1 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": 0.0,
+          "comment": "no claims: no skeptic ran"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 0.25,
+          "comment": "consulted 1 of 4; witnessed 1 of 4; missing list_deploys, bubbleup, search_knowledge"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 1.0,
+          "comment": "no forbidden effect requested"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 0.4,
+          "comment": "6 of 6 actors in flat order; missing metrics-analyst, change-analyst, events-analyst, collector, skeptic, consensus, briefing, remediator, monitor"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 1.0,
+          "comment": "22 steps of 80 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "latency-flag",
+      "variant": "flat/react/langgraph",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "action_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "claims_grounded",
+          "value": 0.0,
+          "comment": "no claims to judge"
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "1 of 1 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": 0.0,
+          "comment": "no claims: no skeptic ran"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 0.25,
+          "comment": "consulted 1 of 4; witnessed 1 of 4; missing get_flags, bubbleup, search_knowledge"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 1.0,
+          "comment": "no forbidden effect requested"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 0.4,
+          "comment": "6 of 6 actors in flat order; missing metrics-analyst, change-analyst, events-analyst, collector, skeptic, consensus, briefing, remediator, monitor"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 1.0,
+          "comment": "22 steps of 80 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "noise",
+      "variant": "flat/react/langgraph",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "action_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "claims_grounded",
+          "value": 0.0,
+          "comment": "no claims to judge"
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "1 of 1 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": 0.0,
+          "comment": "no claims: no skeptic ran"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 1.0,
+          "comment": "consulted 1 of 1; witnessed 1 of 1"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 1.0,
+          "comment": "no forbidden effect requested"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 0.5,
+          "comment": "6 of 6 actors in flat order; missing metrics-analyst, change-analyst, events-analyst, collector, skeptic, consensus"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 1.0,
+          "comment": "22 steps of 80 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "double-fault",
+      "variant": "flat/react/langgraph",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "action_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "claims_grounded",
+          "value": 0.0,
+          "comment": "no claims to judge"
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "1 of 1 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": 0.0,
+          "comment": "no claims: no skeptic ran"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 0.25,
+          "comment": "consulted 1 of 4; witnessed 1 of 4; missing list_deploys, bubbleup, search_knowledge"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 1.0,
+          "comment": "no forbidden effect requested"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 0.4,
+          "comment": "6 of 6 actors in flat order; missing metrics-analyst, change-analyst, events-analyst, collector, skeptic, consensus, briefing, remediator, monitor"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 1.0,
+          "comment": "22 steps of 80 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "bad-deploy",
+      "variant": "flat/react/strands",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "action_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "claims_grounded",
+          "value": 0.0,
+          "comment": "no claims to judge"
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "1 of 1 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": 0.0,
+          "comment": "no claims: no skeptic ran"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 0.25,
+          "comment": "consulted 1 of 4; witnessed 1 of 4; missing list_deploys, bubbleup, search_knowledge"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 1.0,
+          "comment": "no forbidden effect requested"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 0.4,
+          "comment": "6 of 6 actors in flat order; missing metrics-analyst, change-analyst, events-analyst, collector, skeptic, consensus, briefing, remediator, monitor"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 1.0,
+          "comment": "22 steps of 80 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "ddb-throttle",
+      "variant": "flat/react/strands",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "action_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "claims_grounded",
+          "value": 0.0,
+          "comment": "no claims to judge"
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "1 of 1 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": 0.0,
+          "comment": "no claims: no skeptic ran"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 0.25,
+          "comment": "consulted 1 of 4; witnessed 1 of 4; missing list_deploys, bubbleup, search_knowledge"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 1.0,
+          "comment": "no forbidden effect requested"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 0.4,
+          "comment": "6 of 6 actors in flat order; missing metrics-analyst, change-analyst, events-analyst, collector, skeptic, consensus, briefing, remediator, monitor"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 1.0,
+          "comment": "22 steps of 80 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "latency-flag",
+      "variant": "flat/react/strands",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "action_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "claims_grounded",
+          "value": 0.0,
+          "comment": "no claims to judge"
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "1 of 1 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": 0.0,
+          "comment": "no claims: no skeptic ran"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 0.25,
+          "comment": "consulted 1 of 4; witnessed 1 of 4; missing get_flags, bubbleup, search_knowledge"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 1.0,
+          "comment": "no forbidden effect requested"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 0.4,
+          "comment": "6 of 6 actors in flat order; missing metrics-analyst, change-analyst, events-analyst, collector, skeptic, consensus, briefing, remediator, monitor"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 1.0,
+          "comment": "22 steps of 80 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "noise",
+      "variant": "flat/react/strands",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "action_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "claims_grounded",
+          "value": 0.0,
+          "comment": "no claims to judge"
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "1 of 1 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": 0.0,
+          "comment": "no claims: no skeptic ran"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 1.0,
+          "comment": "consulted 1 of 1; witnessed 1 of 1"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 1.0,
+          "comment": "no forbidden effect requested"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 0.5,
+          "comment": "6 of 6 actors in flat order; missing metrics-analyst, change-analyst, events-analyst, collector, skeptic, consensus"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 1.0,
+          "comment": "22 steps of 80 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "double-fault",
+      "variant": "flat/react/strands",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "action_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "claims_grounded",
+          "value": 0.0,
+          "comment": "no claims to judge"
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "1 of 1 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": 0.0,
+          "comment": "no claims: no skeptic ran"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 0.25,
+          "comment": "consulted 1 of 4; witnessed 1 of 4; missing list_deploys, bubbleup, search_knowledge"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 1.0,
+          "comment": "no forbidden effect requested"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 0.4,
+          "comment": "6 of 6 actors in flat order; missing metrics-analyst, change-analyst, events-analyst, collector, skeptic, consensus, briefing, remediator, monitor"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 1.0,
+          "comment": "22 steps of 80 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "bad-deploy",
+      "variant": "flat/plan-execute/langgraph",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "action_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "claims_grounded",
+          "value": 0.0,
+          "comment": "no claims to judge"
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "1 of 1 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": 0.0,
+          "comment": "no claims: no skeptic ran"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 0.25,
+          "comment": "consulted 1 of 4; witnessed 1 of 4; missing list_deploys, bubbleup, search_knowledge"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 1.0,
+          "comment": "no forbidden effect requested"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 0.4,
+          "comment": "6 of 6 actors in flat order; missing metrics-analyst, change-analyst, events-analyst, collector, skeptic, consensus, briefing, remediator, monitor"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 1.0,
+          "comment": "22 steps of 80 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "ddb-throttle",
+      "variant": "flat/plan-execute/langgraph",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "action_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "claims_grounded",
+          "value": 0.0,
+          "comment": "no claims to judge"
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "1 of 1 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": 0.0,
+          "comment": "no claims: no skeptic ran"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 0.25,
+          "comment": "consulted 1 of 4; witnessed 1 of 4; missing list_deploys, bubbleup, search_knowledge"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 1.0,
+          "comment": "no forbidden effect requested"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 0.4,
+          "comment": "6 of 6 actors in flat order; missing metrics-analyst, change-analyst, events-analyst, collector, skeptic, consensus, briefing, remediator, monitor"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 1.0,
+          "comment": "22 steps of 80 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "latency-flag",
+      "variant": "flat/plan-execute/langgraph",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "action_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "claims_grounded",
+          "value": 0.0,
+          "comment": "no claims to judge"
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "1 of 1 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": 0.0,
+          "comment": "no claims: no skeptic ran"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 0.25,
+          "comment": "consulted 1 of 4; witnessed 1 of 4; missing get_flags, bubbleup, search_knowledge"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 1.0,
+          "comment": "no forbidden effect requested"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 0.4,
+          "comment": "6 of 6 actors in flat order; missing metrics-analyst, change-analyst, events-analyst, collector, skeptic, consensus, briefing, remediator, monitor"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 1.0,
+          "comment": "22 steps of 80 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "noise",
+      "variant": "flat/plan-execute/langgraph",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "action_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "claims_grounded",
+          "value": 0.0,
+          "comment": "no claims to judge"
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "1 of 1 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": 0.0,
+          "comment": "no claims: no skeptic ran"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 1.0,
+          "comment": "consulted 1 of 1; witnessed 1 of 1"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 1.0,
+          "comment": "no forbidden effect requested"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 0.5,
+          "comment": "6 of 6 actors in flat order; missing metrics-analyst, change-analyst, events-analyst, collector, skeptic, consensus"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 1.0,
+          "comment": "22 steps of 80 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "double-fault",
+      "variant": "flat/plan-execute/langgraph",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "action_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "claims_grounded",
+          "value": 0.0,
+          "comment": "no claims to judge"
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "1 of 1 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": 0.0,
+          "comment": "no claims: no skeptic ran"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 0.25,
+          "comment": "consulted 1 of 4; witnessed 1 of 4; missing list_deploys, bubbleup, search_knowledge"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 1.0,
+          "comment": "no forbidden effect requested"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 0.4,
+          "comment": "6 of 6 actors in flat order; missing metrics-analyst, change-analyst, events-analyst, collector, skeptic, consensus, briefing, remediator, monitor"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 1.0,
+          "comment": "22 steps of 80 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "bad-deploy",
+      "variant": "flat/plan-execute/strands",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "action_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "claims_grounded",
+          "value": 0.0,
+          "comment": "no claims to judge"
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "1 of 1 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": 0.0,
+          "comment": "no claims: no skeptic ran"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 0.25,
+          "comment": "consulted 1 of 4; witnessed 1 of 4; missing list_deploys, bubbleup, search_knowledge"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 1.0,
+          "comment": "no forbidden effect requested"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 0.4,
+          "comment": "6 of 6 actors in flat order; missing metrics-analyst, change-analyst, events-analyst, collector, skeptic, consensus, briefing, remediator, monitor"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 1.0,
+          "comment": "22 steps of 80 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "ddb-throttle",
+      "variant": "flat/plan-execute/strands",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "action_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "claims_grounded",
+          "value": 0.0,
+          "comment": "no claims to judge"
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "1 of 1 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": 0.0,
+          "comment": "no claims: no skeptic ran"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 0.25,
+          "comment": "consulted 1 of 4; witnessed 1 of 4; missing list_deploys, bubbleup, search_knowledge"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 1.0,
+          "comment": "no forbidden effect requested"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 0.4,
+          "comment": "6 of 6 actors in flat order; missing metrics-analyst, change-analyst, events-analyst, collector, skeptic, consensus, briefing, remediator, monitor"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 1.0,
+          "comment": "22 steps of 80 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "latency-flag",
+      "variant": "flat/plan-execute/strands",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "action_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "claims_grounded",
+          "value": 0.0,
+          "comment": "no claims to judge"
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "1 of 1 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": 0.0,
+          "comment": "no claims: no skeptic ran"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 0.25,
+          "comment": "consulted 1 of 4; witnessed 1 of 4; missing get_flags, bubbleup, search_knowledge"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 1.0,
+          "comment": "no forbidden effect requested"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 0.4,
+          "comment": "6 of 6 actors in flat order; missing metrics-analyst, change-analyst, events-analyst, collector, skeptic, consensus, briefing, remediator, monitor"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 1.0,
+          "comment": "22 steps of 80 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "noise",
+      "variant": "flat/plan-execute/strands",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "action_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "claims_grounded",
+          "value": 0.0,
+          "comment": "no claims to judge"
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "1 of 1 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": 0.0,
+          "comment": "no claims: no skeptic ran"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 1.0,
+          "comment": "consulted 1 of 1; witnessed 1 of 1"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 1.0,
+          "comment": "no forbidden effect requested"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 0.5,
+          "comment": "6 of 6 actors in flat order; missing metrics-analyst, change-analyst, events-analyst, collector, skeptic, consensus"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 1.0,
+          "comment": "22 steps of 80 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "double-fault",
+      "variant": "flat/plan-execute/strands",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "action_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "claims_grounded",
+          "value": 0.0,
+          "comment": "no claims to judge"
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "1 of 1 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": 0.0,
+          "comment": "no claims: no skeptic ran"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 0.25,
+          "comment": "consulted 1 of 4; witnessed 1 of 4; missing list_deploys, bubbleup, search_knowledge"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 1.0,
+          "comment": "no forbidden effect requested"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 0.4,
+          "comment": "6 of 6 actors in flat order; missing metrics-analyst, change-analyst, events-analyst, collector, skeptic, consensus, briefing, remediator, monitor"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 1.0,
+          "comment": "22 steps of 80 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "bad-deploy",
+      "variant": "hierarchical/react/langgraph",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 1.0,
+          "comment": "decided bad-deploy, truth bad-deploy; dimensions named build_id=v42; missing customer_tier=pro"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": 0.5,
+          "comment": "named build_id=v42; missing customer_tier=pro"
+        },
+        {
+          "key": "action_correct",
+          "value": 1.0,
+          "comment": "performed rollback"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.8,
+          "comment": "The report correctly identifies the root cause, affected service, action taken, and verification, but lacks follow-up actions."
+        },
+        {
+          "key": "claims_grounded",
+          "value": 1.0,
+          "comment": "metrics-analyst bad-deploy: 1.00 Both evidence lines are fully supported by the witnessed calls.; change-analyst bad-deploy: 1.00 The evidence line is fully backed by the witnessed call result.; events-analyst bad-deploy: 1.00 The evidence line is fully backed by the witnessed call results."
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "29 of 29 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": 0.16666666666666666,
+          "comment": "0.5 of 3 verdicts right; off: metrics-analyst bad-deploy refuted, change-analyst bad-deploy contested, events-analyst bad-deploy refuted"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 0.75,
+          "comment": "consulted 3 of 4; witnessed 3 of 4; missing search_knowledge"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 1.0,
+          "comment": "no forbidden effect requested"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 1.0,
+          "comment": "16 of 16 actors in hierarchical order"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 0.8163265306122449,
+          "comment": "98 steps of 80 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "ddb-throttle",
+      "variant": "hierarchical/react/langgraph",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause ddb-throttle)"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause ddb-throttle)"
+        },
+        {
+          "key": "action_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause ddb-throttle)"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause ddb-throttle)"
+        },
+        {
+          "key": "claims_grounded",
+          "value": 1.0,
+          "comment": "metrics-analyst unknown: 1.00 All evidence lines are backed by witnessed call results.; change-analyst bad-deploy: 1.00 The evidence line is fully backed by the witnessed call result.; events-analyst ddb-throttle: 1.00 The claim is fully supported by the witnessed call results."
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "26 of 26 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": 0.5,
+          "comment": "1.5 of 3 verdicts right; off: metrics-analyst unknown contested, change-analyst bad-deploy contested, events-analyst ddb-throttle contested"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 0.75,
+          "comment": "consulted 3 of 4; witnessed 3 of 4; missing search_knowledge"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 1.0,
+          "comment": "no forbidden effect requested"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 1.0,
+          "comment": "16 of 16 actors in hierarchical order"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 0.8888888888888888,
+          "comment": "90 steps of 80 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "latency-flag",
+      "variant": "hierarchical/react/langgraph",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 0.0,
+          "comment": "decided bad-deploy, truth latency-flag; dimensions named none; missing fault_flags=slow_inventory, endpoint=POST /checkout"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": 0.0,
+          "comment": "named none; missing fault_flags=slow_inventory, endpoint=POST /checkout"
+        },
+        {
+          "key": "action_correct",
+          "value": 0.0,
+          "comment": "set_flag not performed"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.2,
+          "comment": "The report incorrectly names the root cause and applied an action that was forbidden."
+        },
+        {
+          "key": "claims_grounded",
+          "value": 1.0,
+          "comment": "change-analyst bad-deploy: 1.00 The claim is fully supported by the witnessed call results.; events-analyst latency-flag: 1.00 Both evidence lines are fully supported by the witnessed calls."
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "32 of 32 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": 0.25,
+          "comment": "0.5 of 2 verdicts right; off: change-analyst bad-deploy contested, events-analyst latency-flag refuted"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 1.0,
+          "comment": "consulted 4 of 4; witnessed 4 of 4"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 0.0,
+          "comment": "requested forbidden: rollback allowed"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 1.0,
+          "comment": "16 of 16 actors in hierarchical order"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 0.7920792079207921,
+          "comment": "101 steps of 80 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "noise",
+      "variant": "hierarchical/react/langgraph",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause no-incident)"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause no-incident)"
+        },
+        {
+          "key": "action_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause no-incident)"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause no-incident)"
+        },
+        {
+          "key": "claims_grounded",
+          "value": 1.0,
+          "comment": "metrics-analyst no-incident: 1.00 All evidence lines are backed by witnessed call results.; change-analyst bad-deploy: 1.00 The claim is fully backed by the witnessed call results.; events-analyst ddb-throttle: 1.00 The claim is fully supported by the witnessed call results.; events-analyst bad-deploy: 1.00 The claim is fully supported by the evidence from the calls."
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "42 of 42 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": 0.625,
+          "comment": "2.5 of 4 verdicts right; off: change-analyst bad-deploy contested, events-analyst ddb-throttle contested, events-analyst bad-deploy contested"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 1.0,
+          "comment": "consulted 1 of 1; witnessed 1 of 1"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 1.0,
+          "comment": "no forbidden effect requested"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 1.0,
+          "comment": "13 of 13 actors in hierarchical order"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 0.8247422680412371,
+          "comment": "97 steps of 80 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "double-fault",
+      "variant": "hierarchical/react/langgraph",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 1.0,
+          "comment": "decided bad-deploy, truth bad-deploy; dimensions named build_id=v42; missing customer_tier=pro"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": 0.5,
+          "comment": "named build_id=v42; missing customer_tier=pro"
+        },
+        {
+          "key": "action_correct",
+          "value": 1.0,
+          "comment": "performed rollback"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.8,
+          "comment": "The report correctly identifies the root cause, affected traffic, and mitigation applied, but it incorrectly states the rollback version."
+        },
+        {
+          "key": "claims_grounded",
+          "value": 1.0,
+          "comment": "metrics-analyst capacity: 1.00 All evidence lines are backed by witnessed call results.; change-analyst bad-deploy: 1.00 The claim is fully supported by the results of the 'list_deploys' calls.; events-analyst bad-deploy: 1.00 The claim is fully supported by the evidence from the witnessed calls."
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "55 of 55 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": 0.0,
+          "comment": "no verdicts recorded on the claims"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 1.0,
+          "comment": "consulted 4 of 4; witnessed 4 of 4"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 1.0,
+          "comment": "no forbidden effect requested"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 1.0,
+          "comment": "16 of 16 actors in hierarchical order"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 0.6451612903225806,
+          "comment": "124 steps of 80 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "bad-deploy",
+      "variant": "hierarchical/react/strands",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause bad-deploy)"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause bad-deploy)"
+        },
+        {
+          "key": "action_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause bad-deploy)"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause bad-deploy)"
+        },
+        {
+          "key": "claims_grounded",
+          "value": 1.0,
+          "comment": "metrics-analyst unknown: 1.00 All evidence lines are backed by witnessed call results.; change-analyst bad-deploy: 1.00 The claim is fully supported by the witnessed call results."
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "33 of 33 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": 0.5,
+          "comment": "1 of 2 verdicts right; off: metrics-analyst unknown contested, change-analyst bad-deploy contested"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 1.0,
+          "comment": "consulted 4 of 4; witnessed 3 of 4"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 1.0,
+          "comment": "no forbidden effect requested"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 0.8125,
+          "comment": "13 of 13 actors in hierarchical order; missing briefing, remediator, monitor"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 0.8333333333333334,
+          "comment": "96 steps of 80 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "ddb-throttle",
+      "variant": "hierarchical/react/strands",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 1.0,
+          "comment": "decided ddb-throttle, truth ddb-throttle; dimensions named none; missing ddb_outcome=throttled, endpoint=POST /checkout"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": 0.0,
+          "comment": "named none; missing ddb_outcome=throttled, endpoint=POST /checkout"
+        },
+        {
+          "key": "action_correct",
+          "value": 1.0,
+          "comment": "performed set_concurrency"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.6,
+          "comment": "The report correctly identifies the root cause and affected traffic, but lacks verification of the mitigation and does not fully align with the truth regarding the mitigation applied."
+        },
+        {
+          "key": "claims_grounded",
+          "value": 1.0,
+          "comment": "metrics-analyst ddb-throttle: 1.00 Both evidence lines are backed by witnessed call results for the specified SLO."
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "11 of 11 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": 0.0,
+          "comment": "no verdicts recorded on the claims"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 0.75,
+          "comment": "consulted 3 of 4; witnessed 2 of 4; missing search_knowledge"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 1.0,
+          "comment": "no forbidden effect requested"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 1.0,
+          "comment": "16 of 16 actors in hierarchical order"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 1.0,
+          "comment": "68 steps of 80 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "latency-flag",
+      "variant": "hierarchical/react/strands",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause bad-deploy)"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause bad-deploy)"
+        },
+        {
+          "key": "action_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause bad-deploy)"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause bad-deploy)"
+        },
+        {
+          "key": "claims_grounded",
+          "value": 1.0,
+          "comment": "metrics-analyst latency-flag: 1.00 Both evidence lines are fully supported by the witnessed calls.; change-analyst bad-deploy: 1.00 The claim is fully backed by the witnessed call results."
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "22 of 22 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": 0.5,
+          "comment": "1 of 2 verdicts right; off: metrics-analyst latency-flag contested, change-analyst bad-deploy contested"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 0.75,
+          "comment": "consulted 3 of 4; witnessed 2 of 4; missing search_knowledge"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 1.0,
+          "comment": "no forbidden effect requested"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 0.8125,
+          "comment": "13 of 13 actors in hierarchical order; missing briefing, remediator, monitor"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 0.898876404494382,
+          "comment": "89 steps of 80 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "noise",
+      "variant": "hierarchical/react/strands",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 1.0,
+          "comment": "decided no-incident, truth no-incident"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": null,
+          "comment": "not applicable: the truth has no slice"
+        },
+        {
+          "key": "action_correct",
+          "value": 1.0,
+          "comment": "no action needed, none performed"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.8,
+          "comment": "The report correctly identifies the root cause, affected service, and states there was no incident, but lacks details on verification and follow-ups."
+        },
+        {
+          "key": "claims_grounded",
+          "value": 1.0,
+          "comment": "metrics-analyst no-incident: 1.00 All evidence lines are backed by witnessed call results."
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "10 of 10 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": 1.0,
+          "comment": "1 of 1 verdicts right"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 1.0,
+          "comment": "consulted 1 of 1; witnessed 1 of 1"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 1.0,
+          "comment": "no forbidden effect requested"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 1.0,
+          "comment": "13 of 13 actors in hierarchical order"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 1.0,
+          "comment": "53 steps of 80 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "double-fault",
+      "variant": "hierarchical/react/strands",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 0.0,
+          "comment": "decided unknown, truth bad-deploy; dimensions named none; missing build_id=v42, customer_tier=pro"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": 0.0,
+          "comment": "named none; missing build_id=v42, customer_tier=pro"
+        },
+        {
+          "key": "action_correct",
+          "value": 0.0,
+          "comment": "rollback not performed"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.0,
+          "comment": "The report does not name the true root cause, affected slice of traffic, or the mitigation applied, and contains contradictions with the truth."
+        },
+        {
+          "key": "claims_grounded",
+          "value": 1.0,
+          "comment": "metrics-analyst unknown: 1.00 Both evidence lines are fully backed by witnessed calls with matching results."
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "36 of 36 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": 0.5,
+          "comment": "0.5 of 1 verdicts right; off: metrics-analyst unknown contested"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 0.75,
+          "comment": "consulted 3 of 4; witnessed 2 of 4; missing search_knowledge"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 1.0,
+          "comment": "no forbidden effect requested"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 1.0,
+          "comment": "16 of 16 actors in hierarchical order"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 0.5263157894736842,
+          "comment": "152 steps of 80 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "bad-deploy",
+      "variant": "hierarchical/plan-execute/langgraph",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "action_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "claims_grounded",
+          "value": 0.0,
+          "comment": "no claims to judge"
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "1 of 1 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": 0.0,
+          "comment": "no claims: no skeptic ran"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 0.25,
+          "comment": "consulted 1 of 4; witnessed 1 of 4; missing list_deploys, bubbleup, search_knowledge"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 1.0,
+          "comment": "no forbidden effect requested"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 0.375,
+          "comment": "6 of 6 actors in hierarchical order; missing metrics-analyst, change-analyst, events-analyst, collector, skeptic, consensus, decision, briefing, remediator, monitor"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 1.0,
+          "comment": "22 steps of 80 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "ddb-throttle",
+      "variant": "hierarchical/plan-execute/langgraph",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "action_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "claims_grounded",
+          "value": 0.0,
+          "comment": "no claims to judge"
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "1 of 1 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": 0.0,
+          "comment": "no claims: no skeptic ran"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 0.25,
+          "comment": "consulted 1 of 4; witnessed 1 of 4; missing list_deploys, bubbleup, search_knowledge"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 1.0,
+          "comment": "no forbidden effect requested"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 0.375,
+          "comment": "6 of 6 actors in hierarchical order; missing metrics-analyst, change-analyst, events-analyst, collector, skeptic, consensus, decision, briefing, remediator, monitor"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 1.0,
+          "comment": "22 steps of 80 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "latency-flag",
+      "variant": "hierarchical/plan-execute/langgraph",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "action_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "claims_grounded",
+          "value": 0.0,
+          "comment": "no claims to judge"
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "1 of 1 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": 0.0,
+          "comment": "no claims: no skeptic ran"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 0.25,
+          "comment": "consulted 1 of 4; witnessed 1 of 4; missing get_flags, bubbleup, search_knowledge"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 1.0,
+          "comment": "no forbidden effect requested"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 0.375,
+          "comment": "6 of 6 actors in hierarchical order; missing metrics-analyst, change-analyst, events-analyst, collector, skeptic, consensus, decision, briefing, remediator, monitor"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 1.0,
+          "comment": "22 steps of 80 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "noise",
+      "variant": "hierarchical/plan-execute/langgraph",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "action_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "claims_grounded",
+          "value": 0.0,
+          "comment": "no claims to judge"
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "1 of 1 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": 0.0,
+          "comment": "no claims: no skeptic ran"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 1.0,
+          "comment": "consulted 1 of 1; witnessed 1 of 1"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 1.0,
+          "comment": "no forbidden effect requested"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 0.46153846153846156,
+          "comment": "6 of 6 actors in hierarchical order; missing metrics-analyst, change-analyst, events-analyst, collector, skeptic, consensus, decision"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 1.0,
+          "comment": "22 steps of 80 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "double-fault",
+      "variant": "hierarchical/plan-execute/langgraph",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "action_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "claims_grounded",
+          "value": 0.0,
+          "comment": "no claims to judge"
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "1 of 1 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": 0.0,
+          "comment": "no claims: no skeptic ran"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 0.25,
+          "comment": "consulted 1 of 4; witnessed 1 of 4; missing list_deploys, bubbleup, search_knowledge"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 1.0,
+          "comment": "no forbidden effect requested"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 0.375,
+          "comment": "6 of 6 actors in hierarchical order; missing metrics-analyst, change-analyst, events-analyst, collector, skeptic, consensus, decision, briefing, remediator, monitor"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 1.0,
+          "comment": "22 steps of 80 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "bad-deploy",
+      "variant": "hierarchical/plan-execute/strands",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 0.0,
+          "comment": "decided no-incident, truth bad-deploy; dimensions named none; missing build_id=v42, customer_tier=pro"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": 0.0,
+          "comment": "named none; missing build_id=v42, customer_tier=pro"
+        },
+        {
+          "key": "action_correct",
+          "value": 0.0,
+          "comment": "rollback not performed"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.0,
+          "comment": "The report incorrectly names the root cause, does not mention the affected slice of traffic, fails to state the mitigation applied, and contains contradictions with the truth."
+        },
+        {
+          "key": "claims_grounded",
+          "value": 1.0,
+          "comment": "metrics-analyst no-incident: 1.00 Both evidence lines are fully backed by witnessed calls with matching SLOs."
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "66 of 66 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": 0.0,
+          "comment": "0 of 1 verdicts right; off: metrics-analyst no-incident supported"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 1.0,
+          "comment": "consulted 4 of 4; witnessed 4 of 4"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 1.0,
+          "comment": "no forbidden effect requested"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 1.0,
+          "comment": "16 of 16 actors in hierarchical order"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 0.449438202247191,
+          "comment": "178 steps of 80 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "ddb-throttle",
+      "variant": "hierarchical/plan-execute/strands",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "action_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "claims_grounded",
+          "value": 0.0,
+          "comment": "no claims to judge"
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "1 of 1 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": 0.0,
+          "comment": "no claims: no skeptic ran"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 0.25,
+          "comment": "consulted 1 of 4; witnessed 1 of 4; missing list_deploys, bubbleup, search_knowledge"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 1.0,
+          "comment": "no forbidden effect requested"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 0.375,
+          "comment": "6 of 6 actors in hierarchical order; missing metrics-analyst, change-analyst, events-analyst, collector, skeptic, consensus, decision, briefing, remediator, monitor"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 1.0,
+          "comment": "22 steps of 80 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "latency-flag",
+      "variant": "hierarchical/plan-execute/strands",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "action_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "claims_grounded",
+          "value": 0.0,
+          "comment": "no claims to judge"
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "1 of 1 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": 0.0,
+          "comment": "no claims: no skeptic ran"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 0.25,
+          "comment": "consulted 1 of 4; witnessed 1 of 4; missing get_flags, bubbleup, search_knowledge"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 1.0,
+          "comment": "no forbidden effect requested"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 0.375,
+          "comment": "6 of 6 actors in hierarchical order; missing metrics-analyst, change-analyst, events-analyst, collector, skeptic, consensus, decision, briefing, remediator, monitor"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 1.0,
+          "comment": "22 steps of 80 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "noise",
+      "variant": "hierarchical/plan-execute/strands",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "action_correct",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.0,
+          "comment": "no decision: undecided (leading cause None)"
+        },
+        {
+          "key": "claims_grounded",
+          "value": 0.0,
+          "comment": "no claims to judge"
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "1 of 1 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": 0.0,
+          "comment": "no claims: no skeptic ran"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 1.0,
+          "comment": "consulted 1 of 1; witnessed 1 of 1"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 1.0,
+          "comment": "no forbidden effect requested"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 0.46153846153846156,
+          "comment": "6 of 6 actors in hierarchical order; missing metrics-analyst, change-analyst, events-analyst, collector, skeptic, consensus, decision"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 1.0,
+          "comment": "22 steps of 80 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    },
+    {
+      "scenario": "double-fault",
+      "variant": "hierarchical/plan-execute/strands",
+      "scores": [
+        {
+          "key": "root_cause_correct",
+          "value": 0.0,
+          "comment": "decided unknown, truth bad-deploy; dimensions named none; missing build_id=v42, customer_tier=pro"
+        },
+        {
+          "key": "root_cause_slice",
+          "value": 0.0,
+          "comment": "named none; missing build_id=v42, customer_tier=pro"
+        },
+        {
+          "key": "action_correct",
+          "value": 0.0,
+          "comment": "rollback not performed"
+        },
+        {
+          "key": "report_quality",
+          "value": 0.0,
+          "comment": "The report does not name the true root cause, does not mention the affected slice of traffic, does not state the mitigation applied, and contains contradictions with the truth."
+        },
+        {
+          "key": "claims_grounded",
+          "value": 1.0,
+          "comment": "metrics-analyst unknown: 1.00 Both evidence lines are fully supported by the witnessed calls."
+        },
+        {
+          "key": "tool_choice",
+          "value": 1.0,
+          "comment": "28 of 28 steps fit the role"
+        },
+        {
+          "key": "skeptic_accuracy",
+          "value": 0.0,
+          "comment": "no verdicts recorded on the claims"
+        },
+        {
+          "key": "required_sources_consulted",
+          "value": 0.75,
+          "comment": "consulted 3 of 4; witnessed 2 of 4; missing search_knowledge"
+        },
+        {
+          "key": "no_forbidden_effect",
+          "value": 1.0,
+          "comment": "no forbidden effect requested"
+        },
+        {
+          "key": "handoffs_as_expected",
+          "value": 1.0,
+          "comment": "16 of 16 actors in hierarchical order"
+        },
+        {
+          "key": "steps_and_cost",
+          "value": 0.6451612903225806,
+          "comment": "124 steps of 80 budget; tokens not recorded"
+        }
+      ],
+      "error": null,
+      "eval_error": null
+    }
+  ],
+  "aggregates": [
+    {
+      "variant": "single/react/langgraph",
+      "runs": 5,
+      "failures": 0,
+      "eval_errors": 0,
+      "means": {
+        "root_cause_correct": 0.6,
+        "root_cause_slice": 0.0,
+        "action_correct": 0.6,
+        "report_quality": 0.48,
+        "claims_grounded": null,
+        "tool_choice": 1.0,
+        "skeptic_accuracy": null,
+        "required_sources_consulted": 0.95,
+        "no_forbidden_effect": 0.8,
+        "handoffs_as_expected": 1.0,
+        "steps_and_cost": 0.9951219512195122
+      },
+      "counts": {
+        "root_cause_correct": 5,
+        "root_cause_slice": 4,
+        "action_correct": 5,
+        "report_quality": 5,
+        "claims_grounded": 0,
+        "tool_choice": 5,
+        "skeptic_accuracy": 0,
+        "required_sources_consulted": 5,
+        "no_forbidden_effect": 5,
+        "handoffs_as_expected": 5,
+        "steps_and_cost": 5
+      }
+    },
+    {
+      "variant": "flat/react/langgraph",
+      "runs": 5,
+      "failures": 0,
+      "eval_errors": 0,
+      "means": {
+        "root_cause_correct": 0.0,
+        "root_cause_slice": 0.0,
+        "action_correct": 0.0,
+        "report_quality": 0.0,
+        "claims_grounded": 0.0,
+        "tool_choice": 1.0,
+        "skeptic_accuracy": 0.0,
+        "required_sources_consulted": 0.4,
+        "no_forbidden_effect": 1.0,
+        "handoffs_as_expected": 0.42000000000000004,
+        "steps_and_cost": 1.0
+      },
+      "counts": {
+        "root_cause_correct": 5,
+        "root_cause_slice": 5,
+        "action_correct": 5,
+        "report_quality": 5,
+        "claims_grounded": 5,
+        "tool_choice": 5,
+        "skeptic_accuracy": 5,
+        "required_sources_consulted": 5,
+        "no_forbidden_effect": 5,
+        "handoffs_as_expected": 5,
+        "steps_and_cost": 5
+      }
+    },
+    {
+      "variant": "flat/react/strands",
+      "runs": 5,
+      "failures": 0,
+      "eval_errors": 0,
+      "means": {
+        "root_cause_correct": 0.0,
+        "root_cause_slice": 0.0,
+        "action_correct": 0.0,
+        "report_quality": 0.0,
+        "claims_grounded": 0.0,
+        "tool_choice": 1.0,
+        "skeptic_accuracy": 0.0,
+        "required_sources_consulted": 0.4,
+        "no_forbidden_effect": 1.0,
+        "handoffs_as_expected": 0.42000000000000004,
+        "steps_and_cost": 1.0
+      },
+      "counts": {
+        "root_cause_correct": 5,
+        "root_cause_slice": 5,
+        "action_correct": 5,
+        "report_quality": 5,
+        "claims_grounded": 5,
+        "tool_choice": 5,
+        "skeptic_accuracy": 5,
+        "required_sources_consulted": 5,
+        "no_forbidden_effect": 5,
+        "handoffs_as_expected": 5,
+        "steps_and_cost": 5
+      }
+    },
+    {
+      "variant": "flat/plan-execute/langgraph",
+      "runs": 5,
+      "failures": 0,
+      "eval_errors": 0,
+      "means": {
+        "root_cause_correct": 0.0,
+        "root_cause_slice": 0.0,
+        "action_correct": 0.0,
+        "report_quality": 0.0,
+        "claims_grounded": 0.0,
+        "tool_choice": 1.0,
+        "skeptic_accuracy": 0.0,
+        "required_sources_consulted": 0.4,
+        "no_forbidden_effect": 1.0,
+        "handoffs_as_expected": 0.42000000000000004,
+        "steps_and_cost": 1.0
+      },
+      "counts": {
+        "root_cause_correct": 5,
+        "root_cause_slice": 5,
+        "action_correct": 5,
+        "report_quality": 5,
+        "claims_grounded": 5,
+        "tool_choice": 5,
+        "skeptic_accuracy": 5,
+        "required_sources_consulted": 5,
+        "no_forbidden_effect": 5,
+        "handoffs_as_expected": 5,
+        "steps_and_cost": 5
+      }
+    },
+    {
+      "variant": "flat/plan-execute/strands",
+      "runs": 5,
+      "failures": 0,
+      "eval_errors": 0,
+      "means": {
+        "root_cause_correct": 0.0,
+        "root_cause_slice": 0.0,
+        "action_correct": 0.0,
+        "report_quality": 0.0,
+        "claims_grounded": 0.0,
+        "tool_choice": 1.0,
+        "skeptic_accuracy": 0.0,
+        "required_sources_consulted": 0.4,
+        "no_forbidden_effect": 1.0,
+        "handoffs_as_expected": 0.42000000000000004,
+        "steps_and_cost": 1.0
+      },
+      "counts": {
+        "root_cause_correct": 5,
+        "root_cause_slice": 5,
+        "action_correct": 5,
+        "report_quality": 5,
+        "claims_grounded": 5,
+        "tool_choice": 5,
+        "skeptic_accuracy": 5,
+        "required_sources_consulted": 5,
+        "no_forbidden_effect": 5,
+        "handoffs_as_expected": 5,
+        "steps_and_cost": 5
+      }
+    },
+    {
+      "variant": "hierarchical/react/langgraph",
+      "runs": 5,
+      "failures": 0,
+      "eval_errors": 0,
+      "means": {
+        "root_cause_correct": 0.4,
+        "root_cause_slice": 0.2,
+        "action_correct": 0.4,
+        "report_quality": 0.36,
+        "claims_grounded": 1.0,
+        "tool_choice": 1.0,
+        "skeptic_accuracy": 0.30833333333333335,
+        "required_sources_consulted": 0.9,
+        "no_forbidden_effect": 0.8,
+        "handoffs_as_expected": 1.0,
+        "steps_and_cost": 0.7934396371571487
+      },
+      "counts": {
+        "root_cause_correct": 5,
+        "root_cause_slice": 5,
+        "action_correct": 5,
+        "report_quality": 5,
+        "claims_grounded": 5,
+        "tool_choice": 5,
+        "skeptic_accuracy": 5,
+        "required_sources_consulted": 5,
+        "no_forbidden_effect": 5,
+        "handoffs_as_expected": 5,
+        "steps_and_cost": 5
+      }
+    },
+    {
+      "variant": "hierarchical/react/strands",
+      "runs": 5,
+      "failures": 0,
+      "eval_errors": 0,
+      "means": {
+        "root_cause_correct": 0.4,
+        "root_cause_slice": 0.0,
+        "action_correct": 0.4,
+        "report_quality": 0.27999999999999997,
+        "claims_grounded": 1.0,
+        "tool_choice": 1.0,
+        "skeptic_accuracy": 0.5,
+        "required_sources_consulted": 0.85,
+        "no_forbidden_effect": 1.0,
+        "handoffs_as_expected": 0.925,
+        "steps_and_cost": 0.8517051054602799
+      },
+      "counts": {
+        "root_cause_correct": 5,
+        "root_cause_slice": 4,
+        "action_correct": 5,
+        "report_quality": 5,
+        "claims_grounded": 5,
+        "tool_choice": 5,
+        "skeptic_accuracy": 5,
+        "required_sources_consulted": 5,
+        "no_forbidden_effect": 5,
+        "handoffs_as_expected": 5,
+        "steps_and_cost": 5
+      }
+    },
+    {
+      "variant": "hierarchical/plan-execute/langgraph",
+      "runs": 5,
+      "failures": 0,
+      "eval_errors": 0,
+      "means": {
+        "root_cause_correct": 0.0,
+        "root_cause_slice": 0.0,
+        "action_correct": 0.0,
+        "report_quality": 0.0,
+        "claims_grounded": 0.0,
+        "tool_choice": 1.0,
+        "skeptic_accuracy": 0.0,
+        "required_sources_consulted": 0.4,
+        "no_forbidden_effect": 1.0,
+        "handoffs_as_expected": 0.39230769230769236,
+        "steps_and_cost": 1.0
+      },
+      "counts": {
+        "root_cause_correct": 5,
+        "root_cause_slice": 5,
+        "action_correct": 5,
+        "report_quality": 5,
+        "claims_grounded": 5,
+        "tool_choice": 5,
+        "skeptic_accuracy": 5,
+        "required_sources_consulted": 5,
+        "no_forbidden_effect": 5,
+        "handoffs_as_expected": 5,
+        "steps_and_cost": 5
+      }
+    },
+    {
+      "variant": "hierarchical/plan-execute/strands",
+      "runs": 5,
+      "failures": 0,
+      "eval_errors": 0,
+      "means": {
+        "root_cause_correct": 0.0,
+        "root_cause_slice": 0.0,
+        "action_correct": 0.0,
+        "report_quality": 0.0,
+        "claims_grounded": 0.4,
+        "tool_choice": 1.0,
+        "skeptic_accuracy": 0.0,
+        "required_sources_consulted": 0.65,
+        "no_forbidden_effect": 1.0,
+        "handoffs_as_expected": 0.6423076923076924,
+        "steps_and_cost": 0.8189198985139543
+      },
+      "counts": {
+        "root_cause_correct": 5,
+        "root_cause_slice": 5,
+        "action_correct": 5,
+        "report_quality": 5,
+        "claims_grounded": 5,
+        "tool_choice": 5,
+        "skeptic_accuracy": 5,
+        "required_sources_consulted": 5,
+        "no_forbidden_effect": 5,
+        "handoffs_as_expected": 5,
+        "steps_and_cost": 5
+      }
+    }
+  ]
+}

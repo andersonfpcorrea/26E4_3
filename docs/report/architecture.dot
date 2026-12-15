@@ -1,0 +1,60 @@
+digraph architecture {
+  graph [rankdir=LR, bgcolor="white", fontname="Helvetica", fontsize=22, pad=0.4, nodesep=0.45, ranksep=0.8,
+         label="Agente de plantão multiagente: arquitetura (nível de contêineres, C4)", labelloc=t];
+  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=13, color="#3a4556", fillcolor="#eef2f7"];
+  edge [fontname="Helvetica", fontsize=11, color="#4b5768"];
+
+  human [label="Humano de plantão\n(Telegram, visualizador, MCP)", shape=ellipse, fillcolor="#d7f0df", color="#2f8a55"];
+
+  subgraph cluster_target {
+    label="Serviço monitorado (OrdersTarget, OrdersLoad)"; style="rounded,dashed"; color="#c95050"; fontsize=15;
+    load [label="Gerador de carga\n(EventBridge Scheduler)"];
+    orders [label="API de pedidos\n(API Gateway + Lambda,\nalias live com versões)"];
+    logs [label="Eventos largos\n(CloudWatch Logs)"];
+    flags [label="Feature flags e falhas\n(SSM Parameter Store)"];
+  }
+
+  subgraph cluster_slo {
+    label="SLOs (OrdersSlo)"; style="rounded,dashed"; color="#c95050"; fontsize=15;
+    alarms [label="Alarmes de burn rate\nmulti-janela (CloudWatch)"];
+  }
+
+  subgraph cluster_agent {
+    label="Responder (IncidentAgent)"; style="rounded"; color="#2b5c9e"; fontsize=15;
+    queue [label="Fila SQS\n+ DLQ com alarme"];
+    worker [label="Worker Lambda\nLangGraph: comandante,\nanalistas, cético, consenso,\nremediador, monitor,\nauditor, redator", fillcolor="#fde8c4", color="#d38b12"];
+    gateway [label="Gateway de política\nmatriz de risco 5x5\n+ perfil de autonomia", shape=hexagon, fillcolor="#e6dcf7", color="#7a5cc8"];
+    analyst [label="Analista de eventos\n(Strands, Lambda,\nA2A com SigV4)"];
+    api [label="API HTTP LangServe\n(Lambda Function URL, IAM)"];
+    webhook [label="Webhook do Telegram\n(API Gateway -> SQS)"];
+    ledger [label="Ledger append-only\n+ checkpoints\n(DynamoDB)", shape=cylinder];
+    knowledge [label="Base de conhecimento\nrunbooks, postmortems\n(DynamoDB + Titan)", shape=cylinder];
+  }
+
+  bedrock [label="Amazon Bedrock\nNova Micro (agentes)\nNova Lite (juiz)", shape=component, fillcolor="#fff3d6"];
+  langsmith [label="LangSmith\ntraces, dataset,\nexperimentos", shape=component, fillcolor="#fff3d6"];
+  telegram [label="Telegram Bot API", shape=component, fillcolor="#fff3d6"];
+
+  load -> orders [label="tráfego"];
+  orders -> logs [label="1 evento por request"];
+  flags -> orders [label="falhas injetadas"];
+  logs -> alarms [label="métricas de SLI"];
+  alarms -> queue [label="alarme abre incidente", color="#c95050", penwidth=2];
+  queue -> worker [label="1 registro por vez", penwidth=2];
+  worker -> gateway [label="todo efeito passa aqui", penwidth=2, color="#7a5cc8"];
+  gateway -> orders [label="rollback do alias,\nlimite de concorrência", color="#7a5cc8"];
+  gateway -> flags [label="desliga flag", color="#7a5cc8"];
+  worker -> logs [label="Logs Insights"];
+  worker -> analyst [label="A2A"];
+  worker -> ledger [label="cada passo"];
+  worker -> knowledge [label="busca vetorial"];
+  worker -> bedrock [label="LLM"];
+  analyst -> bedrock;
+  worker -> langsmith [label="traces"];
+  worker -> telegram [label="avisos e pedidos\nde aprovação"];
+  telegram -> webhook [label="botões, /status"];
+  webhook -> queue;
+  human -> telegram [dir=both, label="aprova / rejeita"];
+  human -> api [label="visualizador, MCP"];
+  api -> ledger [label="linha do tempo"];
+}

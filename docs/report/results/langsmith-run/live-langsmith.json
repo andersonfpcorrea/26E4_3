@@ -1,0 +1,12 @@
+{
+  "datasets": "ok",
+  "single/react/langgraph": "ok",
+  "flat/react/langgraph": "ok",
+  "flat/react/strands": "ok",
+  "flat/plan-execute/langgraph": "ok",
+  "flat/plan-execute/strands": "ok",
+  "hierarchical/react/langgraph": "ok",
+  "hierarchical/react/strands": "ok",
+  "hierarchical/plan-execute/langgraph": "ok",
+  "hierarchical/plan-execute/strands": "ok"
+}
